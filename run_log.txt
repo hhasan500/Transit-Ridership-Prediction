@@ -1,0 +1,21 @@
+Raw rows: 48204
+Clean hours: 40564 train: 32451 test: 8113 test begins: 2017-10-26 20:00:00
+Selected settings: 200 None
+                     experiment      phase  train_rows  evaluation_rows   train_MAE         MAE        RMSE        R2
+    Validation trees=10 depth=2 validation       25960             6491 1486.583504 1485.467867 1764.385809  0.218825
+    Validation trees=10 depth=5 validation       25960             6491 1088.299484 1067.737892 1380.812746  0.521557
+ Validation trees=10 depth=None validation       25960             6491  201.235416  244.699715  398.233124  0.960204
+    Validation trees=50 depth=2 validation       25960             6491 1484.648974 1483.070861 1764.319937  0.218884
+    Validation trees=50 depth=5 validation       25960             6491 1087.920872 1067.620055 1380.893490  0.521501
+ Validation trees=50 depth=None validation       25960             6491  194.370550  238.838590  389.834343  0.961865
+   Validation trees=200 depth=2 validation       25960             6491 1485.037089 1483.911425 1762.882275  0.220156
+   Validation trees=200 depth=5 validation       25960             6491 1088.150432 1067.891779 1381.053873  0.521389
+Validation trees=200 depth=None validation       25960             6491  193.281886  237.812497  388.661627  0.962094
+                  Mean baseline       test       32451             8113 1744.426554 1724.121898 1970.358065 -0.000134
+              Linear regression       test       32451             8113  578.984332  573.559282  793.984678  0.837598
+              Unrestricted tree       test       32451             8113    0.471542  365.389190  646.086169  0.892465
+           Original RF settings       test       32451             8113  184.711902  274.247695  480.121729  0.940616
+              Gradient boosting       test       32451             8113  540.550868  526.040948  684.162136  0.879417
+         Validation-selected RF       test       32451             8113  184.711902  274.247695  480.121729  0.940616
+               Calendar only RF       test       32451             8113  261.780374  269.815955  475.175147  0.941833
+                Weather only RF       test       32451             8113 1281.831627 1684.808183 2011.966765 -0.042820
